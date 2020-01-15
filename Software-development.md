@@ -1,15 +1,13 @@
-### Software development
-
-#### Normative references
+## Normative references
 - ISO 26262-6:2018(E) Functional safety. Part 6: Product development at the software level
 
-#### General
+## General
 
-#### Inputs to this clause
-##### Prerequisites
-##### Further supporting information
-#### Requirements and recommendations
-#### Work products
+### Inputs to this clause
+#### Prerequisites
+#### Further supporting information
+### Requirements and recommendations
+### Work products
 
 ## Annex A (informative) Overview
 ## Annex B (normative) Bitcoin
